@@ -1,5 +1,7 @@
 # Netstate MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-usenetstate-mcp-e40e9572/badge.svg)](https://www.tensorblock.co/mcp/servers/github-usenetstate-mcp-e40e9572)
+
 Search 128 million official company registrations across every US state, DC, Puerto Rico and Canada.
 
 This repository is a public listing for the Netstate MCP server. The server itself runs remotely — this repo does **not** contain the production site source, only the metadata files used by MCP directories.
